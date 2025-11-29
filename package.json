@@ -1,0 +1,23 @@
+{
+  "name": "cqn-java-highlighter",
+  "displayName": "CQN in Java Highlighter",
+  "description": "Simple injection to highlight basic CAP CQN/CQL keywords inside Java files (Select, from, where, columns, orderBy, lambda params).",
+  "version": "0.0.1",
+  "publisher": "you",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Languages"
+  ],
+  "contributes": {
+    "grammars": [
+      {
+        "language": "java",
+        "scopeName": "java.cqn",
+        "path": "./syntaxes/cqn-in-java.tmLanguage.json",
+        "injectTo": ["source.java"]
+      }
+    ]
+  }
+}
